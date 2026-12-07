@@ -1,0 +1,9 @@
+{
+  "rows": [
+    {
+      "id": "missing-cand",
+      "specifier": ">=1.0",
+      "stated": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
+python3 -B - <<'PY'
+from pathlib import Path
+import subprocess
+import sys
+for name, code in [('clean', 0), ('advisories', 0), ('errors', 1), ('bad_input', 2)]:
+    result = subprocess.run([sys.executable, '-B', '-m', 'version_spec_check', f'samples/{name}.json'], capture_output=True, text=True)
+    expected = Path(f'samples/{name}.stderr.expected.txt' if code == 2 else f'samples/{name}.expected.txt').read_text()
+    assert result.returncode == code and result.stdout == ('' if code == 2 else expected) and result.stderr == (expected if code == 2 else ''), name
+assert not any(p.name == '__pycache__' or p.suffix == '.pyc' for p in Path('.').rglob('*'))
+PY

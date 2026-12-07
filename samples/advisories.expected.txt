@@ -1,0 +1,7 @@
+samples/advisories.json arb-1 match-ops info: tools MAY warn on === vs ===1.0 (rule: Arbitrary equality)
+samples/advisories.json arb-2 match-ops info: tools MAY warn on === vs ===1.0 (rule: Arbitrary equality)
+samples/advisories.json arb-3 match-ops info: tools MAY warn on === vs ===FOOBAR (rule: Arbitrary equality)
+samples/advisories.json pre-prefix-1 match-ops warn: packaging-26 rejects pre-release prefix vs ==1.0a1.* (rule: Version matching)
+samples/advisories.json epoch-1 ordered-ops info: epochs discouraged (Jan 2026) vs >=1!1.0 (rule: Version epochs)
+samples/advisories.json drift-25 prerelease-policy warn: packaging-25=False,packaging-26=True vs packaging-25=False (rule: Handling of pre-releases)
+samples/advisories.json drift-26 prerelease-policy warn: packaging-25=False,packaging-26=True vs packaging-26=True (rule: Handling of pre-releases)

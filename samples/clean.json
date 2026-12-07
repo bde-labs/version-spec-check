@@ -1,0 +1,239 @@
+{
+  "rows": [
+    {
+      "id": "norm-0",
+      "candidate": "1.0-alpha_1",
+      "stated": {
+        "normal": "1.0a1"
+      }
+    },
+    {
+      "id": "norm-1",
+      "candidate": "v1.0",
+      "stated": {
+        "normal": "1.0"
+      }
+    },
+    {
+      "id": "norm-2",
+      "candidate": "1.1RC1",
+      "stated": {
+        "normal": "1.1rc1"
+      }
+    },
+    {
+      "id": "norm-3",
+      "candidate": "1.0-1",
+      "stated": {
+        "normal": "1.0.post1"
+      }
+    },
+    {
+      "id": "norm-4",
+      "candidate": "1.0.POST",
+      "stated": {
+        "normal": "1.0.post0"
+      }
+    },
+    {
+      "id": "norm-5",
+      "candidate": "00.09000",
+      "stated": {
+        "normal": "0.9000"
+      }
+    },
+    {
+      "id": "norm-6",
+      "candidate": "1.0+FOO_bar-1",
+      "stated": {
+        "normal": "1.0+foo.bar.1"
+      }
+    },
+    {
+      "id": "case-0",
+      "specifier": "==1.1",
+      "candidate": "1.1.0",
+      "stated": true
+    },
+    {
+      "id": "case-1",
+      "specifier": "==1.1.*",
+      "candidate": "1.1.post1",
+      "stated": true
+    },
+    {
+      "id": "case-2",
+      "specifier": "!=1.1.*",
+      "candidate": "1.1.post1",
+      "stated": false
+    },
+    {
+      "id": "case-3",
+      "specifier": "==1.0",
+      "candidate": "1.0+local",
+      "stated": true
+    },
+    {
+      "id": "case-4",
+      "specifier": "==1.0+local",
+      "candidate": "1.0",
+      "stated": false
+    },
+    {
+      "id": "case-5",
+      "specifier": ">1.7",
+      "candidate": "1.7.post1",
+      "stated": false
+    },
+    {
+      "id": "case-6",
+      "specifier": ">1.7.post1",
+      "candidate": "1.7.post2",
+      "stated": true
+    },
+    {
+      "id": "case-7",
+      "specifier": "<1.7",
+      "candidate": "1.7rc1",
+      "stated": false
+    },
+    {
+      "id": "case-8",
+      "specifier": "<1.7",
+      "candidate": "1.6.9",
+      "stated": true
+    },
+    {
+      "id": "case-9",
+      "specifier": "<=1.7",
+      "candidate": "1.7+local",
+      "stated": true
+    },
+    {
+      "id": "case-10",
+      "specifier": ">=1.7",
+      "candidate": "1.7+local",
+      "stated": true
+    },
+    {
+      "id": "case-11",
+      "specifier": "<1.7.post1",
+      "candidate": "1.7rc1",
+      "stated": true
+    },
+    {
+      "id": "case-12",
+      "specifier": "<2.0",
+      "candidate": "1!1.0",
+      "stated": false
+    },
+    {
+      "id": "case-13",
+      "specifier": "~=2.2",
+      "candidate": "2.9",
+      "stated": true
+    },
+    {
+      "id": "case-14",
+      "specifier": "~=1.4.5",
+      "candidate": "1.5",
+      "stated": false
+    },
+    {
+      "id": "case-15",
+      "specifier": "~=1.4.5a4",
+      "candidate": "1.4.5a5",
+      "stated": true
+    },
+    {
+      "id": "case-16",
+      "specifier": "~=2.2.post3",
+      "candidate": "2.2.post2",
+      "stated": false
+    },
+    {
+      "id": "case-17",
+      "specifier": "~=0.0",
+      "candidate": "0.1",
+      "stated": true
+    },
+    {
+      "id": "case-18",
+      "specifier": "~=2.2.0",
+      "candidate": "2.2.1",
+      "stated": true
+    },
+    {
+      "id": "list-1",
+      "specifier": ">=1.0",
+      "candidates": [
+        "1.0",
+        "1.1.dev0",
+        "1.1a1"
+      ],
+      "stated": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "list-2",
+      "specifier": ">=1.0",
+      "candidates": [
+        "1.1.dev0",
+        "1.1a1"
+      ],
+      "stated": [
+        "1.1.dev0",
+        "1.1a1"
+      ]
+    },
+    {
+      "id": "list-3",
+      "specifier": ">=1.0",
+      "candidates": [
+        "1.0",
+        "1.1a1"
+      ],
+      "stated": [
+        "1.0",
+        "1.1a1"
+      ],
+      "policy": "allow-pre"
+    },
+    {
+      "id": "list-4",
+      "specifier": ">=1.0",
+      "candidates": [
+        "1.1a1"
+      ],
+      "stated": [],
+      "policy": "deny-pre"
+    },
+    {
+      "id": "list-5",
+      "specifier": "<1.7.post1",
+      "candidates": [
+        "1.7rc1",
+        "1.0"
+      ],
+      "stated": [
+        "1.0"
+      ]
+    },
+    {
+      "id": "list-6",
+      "specifier": ">=1.0",
+      "candidates": [
+        "1.0",
+        "1.1a1"
+      ],
+      "stated": [
+        "1.0",
+        "1.1a1"
+      ],
+      "installed": [
+        "1.1.0-alpha_1"
+      ]
+    }
+  ]
+}

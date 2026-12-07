@@ -1,0 +1,48 @@
+{
+  "rows": [
+    {
+      "id": "arb-1",
+      "specifier": "===1.0",
+      "candidate": "1.0+downstream1",
+      "stated": false
+    },
+    {
+      "id": "arb-2",
+      "specifier": "===1.0",
+      "candidate": "1.0.0",
+      "stated": false
+    },
+    {
+      "id": "arb-3",
+      "specifier": "===FOOBAR",
+      "candidate": "foobar",
+      "stated": true
+    },
+    {
+      "id": "pre-prefix-1",
+      "specifier": "==1.0a1.*",
+      "candidate": "1.0a1.post1",
+      "stated": true
+    },
+    {
+      "id": "epoch-1",
+      "specifier": ">=1!1.0",
+      "candidate": "1!1.2",
+      "stated": true
+    },
+    {
+      "id": "drift-25",
+      "specifier": ">=1.0",
+      "candidate": "1.1.dev0",
+      "stated": false,
+      "stated_by": "packaging-25"
+    },
+    {
+      "id": "drift-26",
+      "specifier": ">=1.0",
+      "candidate": "1.1.dev0",
+      "stated": true,
+      "stated_by": "packaging-26"
+    }
+  ]
+}
